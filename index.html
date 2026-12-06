@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMKEU — Sistem Informasi Keuangan Fakultas Teknik Universitas Janabadra</title>
+  <meta name="description" content="Sistem Informasi Keuangan Fakultas Teknik Universitas Janabadra: honor, pembayaran, persetujuan, penerimaan, kas dan anggaran">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=110">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d3557'/%3E%3Crect x='6' y='10' width='20' height='13' rx='3' fill='%23fff'/%3E%3Ccircle cx='16' cy='16.5' r='3.2' fill='%23e9a23b'/%3E%3Cpath d='M9 8h14' stroke='%23e9a23b' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect width="32" height="32" rx="8" fill="#274a75"/><rect x="6" y="10" width="20" height="13" rx="3" fill="#fff"/><circle cx="16" cy="16.5" r="3.2" fill="#e9a23b"/><path d="M9 8h14" stroke="#e9a23b" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text"><b>SIMKEU</b><small id="brandSub">Fakultas Teknik · UJB</small></span>
+    </a>
+    <button class="navtoggle" id="navtoggle" aria-label="Menu">☰</button>
+    <nav class="nav" id="nav"></nav>
+    <select class="yearsel" id="yearsel" title="Tahun anggaran" aria-label="Tahun anggaran"></select>
+    <div class="usermenu" id="usermenu"></div>
+  </header>
+  <main id="app" class="app"><div class="boot">Memuat SIMKEU…</div></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="modal-root"></div>
+  <datalist id="dlBelanja"></datalist>
+  <datalist id="dlPendapatan"></datalist>
+  <datalist id="dlPenerima"></datalist>
+  <script>document.write('<script src="config.js?t=' + Date.now() + '"><\/script>');</script>
+  <script src="app.js?v=110"></script>
+</body>
+</html>
